@@ -54,4 +54,15 @@ const projects = [
     repoUrl: "https://github.com/Dreffy-0/TodoApp",
     demoUrl: null,
   },
+  {
+    id: 6,
+    titulo: "E-commerce — Testes Unitários & CI/CD",
+    categoriaLabel: "QA · JUnit 5 · CI/CD",
+    categorias: ["qa", "dados"],
+    descricao:
+      "Aplicação Java com Maven e MySQL estruturada com 7 testes unitários em JUnit 5 (relatórios Surefire XML) e pipeline automatizado de CI/CD no GitLab (build, test e deploy).",
+    tecnologias: ["Java", "JUnit 5", "Maven", "MySQL", "GitLab CI/CD"],
+    repoUrl: "https://gitlab.com/Dreffy-0/projeto-ecommerce",
+    demoUrl: null,
+  },
 ];
