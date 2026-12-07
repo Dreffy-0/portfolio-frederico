@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfólio de Frederico Augusto Ferreira — TI Júnior com foco em QA, Suporte Técnico, Banco de Dados (SQL) e Engenharia de Software."
+    />
+    <title>Frederico Augusto | Portfólio de TI</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="container header__content">
+        <a href="#inicio" class="logo">Frederico<span>.dev</span></a>
+
+        <nav class="nav" aria-label="Navegação principal">
+          <ul class="nav__list">
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#projetos">Projetos</a></li>
+            <li><a href="#habilidades">Habilidades</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="inicio" class="hero">
+        <div class="container hero__content">
+          <p class="hero__tag">
+            Brasília, DF · Disponível para vagas de TI Júnior
+          </p>
+          <h1>Olá, eu sou o <span>Frederico Augusto</span></h1>
+          <p class="hero__subtitle">
+            Formando em <strong>Engenharia de Software (UCB)</strong> e Técnico
+            em Informática (Senac DF), com foco em
+            <strong>QA (Testes de Software)</strong>,
+            <strong>Suporte Técnico / Sustentação</strong> e
+            <strong>Banco de Dados (SQL)</strong>.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#projetos" class="btn btn--primary">Ver projetos</a>
+            <a
+              href="https://www.linkedin.com/in/frederico-augusto-ferreira/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--secondary"
+            >
+              LinkedIn
+            </a>
+            <a
+              href="https://github.com/Dreffy-0"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--secondary"
+            >
+              GitHub
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section id="sobre" class="section">
+        <div class="container">
+          <h2 class="section__title">Sobre mim</h2>
+          <p class="section__text">
+            Sou estudante na reta final de Engenharia de Software pela
+            Universidade Católica de Brasília (conclusão em dez/2026) e Técnico
+            em Informática pelo Senac DF. Atuei na prática com suporte técnico
+            no laboratório de informática da UCB, diagnosticando falhas,
+            configurando softwares e atendendo usuários.
+          </p>
+          <p class="section__text">
+            Hoje uno minha base em desenvolvimento web, bancos de dados
+            relacionais (SQL) e resolução de problemas para construir projetos
+            práticos focados em qualidade de software, organização de dados e
+            aplicações reais.
+          </p>
+        </div>
+      </section>
+
+      <section id="projetos" class="section section--alt">
+        <div class="container">
+          <h2 class="section__title">Projetos</h2>
+          <p class="section__text">
+            Filtre por área para explorar os projetos que venho construindo:
+          </p>
+
+          <div
+            class="filters"
+            role="group"
+            aria-label="Filtrar projetos por categoria"
+          >
+            <button
+              type="button"
+              class="filter-btn is-active"
+              data-filter="todos"
+            >
+              Todos
+            </button>
+            <button type="button" class="filter-btn" data-filter="qa">
+              QA &amp; Testes
+            </button>
+            <button type="button" class="filter-btn" data-filter="dados">
+              Dados &amp; SQL
+            </button>
+            <button type="button" class="filter-btn" data-filter="web">
+              Web &amp; Mobile
+            </button>
+          </div>
+
+          <div id="projects-grid" class="projects-grid"></div>
+        </div>
+      </section>
+
+      <section id="habilidades" class="section">
+        <div class="container">
+          <h2 class="section__title">Habilidades &amp; Ferramentas</h2>
+
+          <div class="skills-grid">
+            <article class="skill-card">
+              <h3>QA &amp; Suporte Técnico</h3>
+              <ul>
+                <li>Testes de Software (funcionais e exploratórios)</li>
+                <li>Diagnóstico e resolução de problemas</li>
+                <li>Suporte N1, redes básicas e Linux (Ubuntu)</li>
+                <li>Git &amp; GitHub</li>
+              </ul>
+            </article>
+
+            <article class="skill-card">
+              <h3>Banco de Dados</h3>
+              <ul>
+                <li>SQL (consultas, joins, modelagem relacional)</li>
+                <li>MySQL</li>
+                <li>SQLite</li>
+              </ul>
+            </article>
+
+            <article class="skill-card">
+              <h3>Desenvolvimento</h3>
+              <ul>
+                <li>HTML5, CSS3 &amp; JavaScript</li>
+                <li>TypeScript, React &amp; React Native</li>
+                <li>Noções de Node.js, Java e Python</li>
+                <li>APIs REST</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contato" class="section section--alt">
+        <div class="container contact">
+          <h2 class="section__title">Vamos conversar?</h2>
+          <p class="section__text">
+            Estou aberto a oportunidades de TI Júnior (Suporte Técnico, QA ou
+            Banco de Dados), presencial/híbrido em Brasília-DF ou remoto.
+          </p>
+          <div class="contact__links">
+            <a
+              href="mailto:fredericoaugustoferraz@gmail.com"
+              class="btn btn--primary"
+            >
+              Enviar e-mail
+            </a>
+            <a
+              href="https://www.linkedin.com/in/frederico-augusto-ferreira/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--secondary"
+            >
+              Conectar no LinkedIn
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>
+          &copy; <span id="current-year"></span> Frederico Augusto Ferreira.
+          Feito com HTML, CSS e JavaScript.
+        </p>
+      </div>
+    </footer>
+
+    <script src="./js/projects.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
