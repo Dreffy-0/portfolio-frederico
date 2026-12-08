@@ -65,4 +65,21 @@ const projects = [
     repoUrl: "https://gitlab.com/Dreffy-0/projeto-ecommerce",
     demoUrl: null,
   },
+  {
+    id: 7,
+    titulo: "QA Portfolio Suite — API & Automação E2E",
+    categoriaLabel: "QA · Playwright · CI",
+    categorias: ["qa"],
+    descricao:
+      "Suíte completa de QA com casos de teste em BDD/Gherkin, relatório de bug padrão Jira, API REST local em Node.js, 15 testes automatizados (API + E2E com Playwright) e CI no GitHub Actions.",
+    tecnologias: [
+      "Playwright",
+      "JavaScript",
+      "API REST",
+      "BDD/Gherkin",
+      "GitHub Actions",
+    ],
+    repoUrl: "https://github.com/Dreffy-0/qa-portfolio-suite",
+    demoUrl: "https://github.com/Dreffy-0/qa-portfolio-suite/actions",
+  },
 ];
